@@ -1,0 +1,6 @@
+{
+  "name": "RR Property Bandung",
+  "description": "Premium property landing page and administrative CMS for RR Property Bandung. High-end property listings, client lead capturing, and an interactive admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
